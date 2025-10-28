@@ -1,0 +1,6 @@
+#faça um programa em pythom que abra e reproduza um audio em mp3
+import pygame
+pygame.init()
+pygame.mixer.music.load('exe21.mp3')
+pygame.mixer.music.play()
+pygame.event.wait()
